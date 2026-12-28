@@ -1,6 +1,6 @@
 
 
-//Solution for Way too Long  Words
+#Solution for Way too Long  Words
 
 n = int(input())
 
